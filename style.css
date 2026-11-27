@@ -798,6 +798,7 @@ strong {
   font-weight: 700;
   color: #60a5fa;
 }
+
 /* Projects page: recruiter-friendly typography and links.
    Scoped to project-list so research and home page styling remain unchanged. */
 .project-list .project-item {
@@ -1016,4 +1017,9 @@ strong {
     font-size: 13px;
     padding: 6px 10px;
   }
+}
+
+
+.accepted-detail {
+  color: #8FBAA9;
 }
