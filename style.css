@@ -1017,9 +1017,8 @@ strong {
     font-size: 13px;
     padding: 6px 10px;
   }
-}
 
-
-.accepted-detail {
-  color: #8FBAA9;
+  .accepted-detail {
+    color: #8FBAA9;
+  }
 }
